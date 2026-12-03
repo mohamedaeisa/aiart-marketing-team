@@ -1,0 +1,403 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIART | جرّب فريق التسويق على مجالك</title><meta name="description" content="اختار مجالك واكتب اسم بيزنسك وشوف خطة الشهر والمحتوى بيتجهز بموافقتك."><style>
+:root{--bg:#f7f2e8;--paper:#fffdf8;--ink:#14201a;--mut:#56645c;--g:#128c4a;--gd:#0f2a20;--gl:#dff3e6;--co:#e4572e;--line:#e5dccb;--r:18px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","Noto Sans Arabic","Tahoma","Arial",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+section{padding:56px 0}
+h1,h2,h3{line-height:1.35}
+h2{font-size:clamp(26px,5.5vw,40px);margin-bottom:12px;letter-spacing:-.2px}
+.lead{color:var(--mut);max-width:60ch;margin-bottom:28px}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--g);background:var(--gl);padding:2px 12px;border-radius:99px;margin-bottom:14px}
+nav{position:sticky;top:0;z-index:20;background:rgba(247,242,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.5px;text-decoration:none}
+.logo i{font-style:normal;color:var(--g)}
+nav ul{display:none;list-style:none;padding:0;gap:22px;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mut)}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--g);color:#fff;font-weight:700;padding:12px 22px;border-radius:99px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:focus-visible,.chip:focus-visible,.case:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+.hero{padding:36px 0 48px}
+.hero .wrap{display:grid;gap:36px}
+h1{font-size:clamp(32px,8vw,60px);font-weight:900;letter-spacing:-.5px;margin-bottom:16px}
+h1 em{font-style:normal;color:var(--g);background:linear-gradient(transparent 62%,var(--gl) 62%)}
+.hero p.lead{font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* whatsapp mock */
+.phone{background:#0b141a;border-radius:30px;padding:10px;max-width:360px;margin-inline:auto;box-shadow:0 24px 50px -20px rgba(15,42,32,.5);width:100%}
+.screen{background:#efe7da;background-image:radial-gradient(#e3d9c8 1px,transparent 1px);background-size:14px 14px;border-radius:22px;overflow:hidden}
+.bar{background:#075e54;color:#fff;padding:10px 14px;display:flex;gap:10px;align-items:center;font-size:15px}
+.bar .av{width:34px;height:34px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:16px}
+.bar small{display:block;opacity:.8;font-size:12px;line-height:1.3}
+.chat{padding:14px 10px;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.6}
+.b{max-width:88%;padding:8px 12px;border-radius:12px;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.in{background:#fff;align-self:flex-start;border-top-right-radius:2px}
+.out{align-self:flex-end}
+.chat .me{background:#d9fdd3;align-self:flex-end;border-top-left-radius:2px}
+.prev{background:#fff;border:1px dashed #cfc6b3;border-radius:10px;padding:8px;margin:6px 0;font-size:13px;color:var(--mut)}
+.prev b{display:block;color:var(--ink);font-size:14px}
+.acts{display:flex;gap:6px;margin-top:6px}
+.acts span{flex:1;text-align:center;font-size:13px;font-weight:700;padding:5px 0;border-radius:8px;background:#f0f4f1;border:1px solid #d5ddd7}
+.acts .ok{background:var(--g);color:#fff;border-color:var(--g)}
+.acts .no{color:var(--co)}
+/* loop */
+.loop{background:var(--gd);color:#fff;border-radius:28px;padding:36px 22px}
+.loop h2{color:#fff}.loop .lead{color:#b9cfc3}
+.cycle{display:grid;gap:12px;counter-reset:c;margin-top:8px}
+.cyc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.cyc b{font-size:20px}
+.cyc p{color:#d4e5da;font-size:15px}
+.cyc.key{background:var(--g);border-color:var(--g)}
+.cyc.key p{color:#eaffef}
+/* agents */
+.grid{display:grid;gap:14px}
+.agent,.case{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.agent h3{font-size:19px}
+.agent .en{font-size:13px;color:var(--mut);direction:ltr;display:inline-block}
+.agent-top{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.agent-ico{width:46px;height:46px;border-radius:14px;background:var(--gd);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800;flex:none}
+.agent p{font-size:15.5px;color:var(--mut)}
+.agent .out{margin-top:8px;color:var(--ink);font-size:15px}
+.agent.head{border-color:var(--g);background:linear-gradient(#fff,#f1faf4)}
+/* steps */
+ol.steps{list-style:none;padding:0;display:grid;gap:14px}
+.steps li{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800}
+.steps h3{font-size:18px}.steps p{color:var(--mut);font-size:15.5px}
+/* cases */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:14px;scrollbar-width:thin}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--paper);padding:6px 14px;border-radius:99px;font:inherit;font-size:14.5px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.case h3{font-size:19px;margin-bottom:6px}
+.case p{font-size:15px;color:var(--mut);margin-top:6px}
+.case b{color:var(--ink)}
+.case .season{color:var(--g);font-weight:600}
+.case .season b{color:var(--g)}
+.case .limit{background:#fff3ee;border-radius:10px;padding:6px 10px;color:#7a2a12}
+.case .limit b{color:#7a2a12}
+.case[hidden]{display:none}
+/* honesty */
+.honest{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:28px 22px}
+.honest ul{list-style:none;padding:0;display:grid;gap:10px;margin-top:14px}
+.honest li{padding-inline-start:28px;position:relative;font-size:16px}
+.honest li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--g);font-weight:900}
+.final{text-align:center;background:var(--g);color:#fff;border-radius:28px;padding:44px 22px}
+.final h2{color:#fff}.final p{color:#e1f7e9;max-width:48ch;margin:0 auto 22px}
+.final .btn{background:#fff;color:var(--gd)}
+footer{padding:28px 0 40px;color:var(--mut);font-size:14px;text-align:center}
+@media(min-width:720px){
+ nav ul{display:flex}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center}
+ .cycle{grid-template-columns:repeat(2,1fr)}
+ ol.steps{grid-template-columns:repeat(2,1fr)}
+ section{padding:72px 0}
+ .loop,.honest,.final{padding:48px}
+}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.grid.ag{grid-template-columns:repeat(4,1fr)}ol.steps{grid-template-columns:repeat(5,1fr)}.steps li{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#demo{max-width:560px;margin:0 auto;padding:0 14px}
+#demo *{box-sizing:border-box}
+#demo .d-card{background:#fff;border:1px solid #e3dccb;border-radius:18px;padding:20px 16px;box-shadow:0 6px 24px rgba(20,32,26,.07)}
+#demo .d-h{font-size:24px;line-height:1.4;margin:0 0 6px}
+#demo .d-p{margin:0 0 14px;color:#3b4a42;font-size:16px}
+#demo .d-lab{display:block;font-weight:700;margin:14px 0 6px;font-size:15px}
+#demo .d-chips{display:flex;flex-wrap:wrap;gap:8px}
+#demo .d-chip{font:inherit;font-size:15px;padding:8px 12px;border-radius:999px;border:1px solid #cfc7b2;background:#fbf8f0;color:#14201a;cursor:pointer;min-height:40px}
+#demo .d-chip[aria-pressed=true]{background:#128c4a;border-color:#128c4a;color:#fff}
+#demo .d-in{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #cfc7b2;border-radius:12px;background:#fff;color:#14201a}
+#demo .d-go{width:100%;margin-top:16px;font:inherit;font-size:18px;font-weight:700;padding:14px;border:0;border-radius:14px;background:#128c4a;color:#fff;cursor:pointer;min-height:52px}
+#demo .d-err{margin-top:10px;color:#b3321a;font-weight:700}
+#demo .d-small{font-size:13px;color:#5b685f;margin:10px 2px;line-height:1.7}
+#demo .d-wa{border-radius:18px;overflow:hidden;border:1px solid #cfd9cc;background:#e9e2d3;box-shadow:0 6px 24px rgba(20,32,26,.1)}
+#demo .d-bar{display:flex;align-items:center;gap:10px;background:#0f2a20;color:#fff;padding:10px 12px}
+#demo .d-bar small{display:block;color:#b6cfc0;font-size:12px}
+#demo .d-av{width:38px;height:38px;border-radius:50%;background:#128c4a;display:grid;place-items:center;font-weight:700;flex:none}
+#demo .d-reset{margin-inline-start:auto;font:inherit;font-size:12px;background:transparent;border:1px solid #577;color:#cfe;border-radius:8px;padding:5px 8px;cursor:pointer}
+#demo .d-chat{padding:12px 10px;display:flex;flex-direction:column;gap:10px}
+#demo .d-msg{background:#fff;border-radius:4px 14px 14px 14px;padding:11px 12px;max-width:100%;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+#demo .d-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:#dff3e6;color:#0f5a32}
+#demo .t-reel{background:#fde3da;color:#8a2c10}#demo .t-ad{background:#fff0c9;color:#6b4a00}#demo .t-design{background:#e5e3fb;color:#3a2f8a}#demo .t-article{background:#d9eef6;color:#0d4a63}
+#demo .d-dt{font-size:12px;color:#5b685f;margin:4px 0 0}
+#demo .d-ti{font-weight:700;margin-top:4px;line-height:1.6}
+#demo .d-del{text-decoration:line-through;color:#8a8a8a}
+#demo .d-why{font-size:14px;color:#3b4a42;margin:2px 0 6px;line-height:1.7}
+#demo .d-acts{display:flex;gap:8px;margin-top:8px}
+#demo .d-acts button,#demo .d-editbox button{flex:1;font:inherit;font-size:15px;font-weight:700;padding:10px 6px;border-radius:10px;border:1px solid #cfc7b2;background:#fbf8f0;color:#14201a;cursor:pointer;min-height:44px}
+#demo .d-acts .d-ok,#demo .d-editbox .d-ok,#demo .d-all{background:#128c4a;border-color:#128c4a;color:#fff}
+#demo .d-acts .d-no{color:#b3321a;border-color:#e4b5aa}
+#demo .d-allw{text-align:center}#demo .d-all{width:100%;font:inherit;font-weight:700;padding:12px;border-radius:12px;border:0;cursor:pointer;min-height:46px}
+#demo .d-work{margin-top:8px;color:#0f5a32;font-weight:700;animation:dp 1s infinite}
+@keyframes dp{50%{opacity:.4}}
+#demo .d-done{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;color:#0f5a32}
+#demo .d-content{margin-top:6px;background:#f7f2e8;border-radius:10px;padding:10px;font-size:15px;line-height:1.8}
+#demo .d-k{font-size:12px;font-weight:700;color:#5b685f;margin-bottom:4px}
+#demo .d-t{white-space:pre-wrap}
+#demo .d-tags{color:#0f5a32;margin-top:6px;font-size:14px}
+#demo .d-sc>div,#demo .d-brief>div{padding:6px 0;border-top:1px dashed #d8cfb8}
+#demo .d-sc>div:first-child,#demo .d-brief>div:first-child{border-top:0}
+#demo .d-sc b{display:block;color:#0f5a32;font-size:13px}
+#demo .d-sc em{color:#5b685f;font-style:normal}
+#demo .d-brief b{display:block;font-size:12px;color:#5b685f}
+#demo .d-note,#demo .d-ed{font-size:13px;color:#6b4a00;margin-top:8px;background:#fff7dd;border-radius:8px;padding:6px 8px}
+#demo .d-ed{background:#e6f6ec;color:#0f5a32}
+#demo .d-editbox{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+#demo textarea{font:inherit;font-size:16px;width:100%;border:1px solid #cfc7b2;border-radius:10px;padding:8px}
+#demo .d-sum{border:2px solid #128c4a}
+#demo .d-nums{display:flex;gap:8px;margin:8px 0}
+#demo .d-nums>div{flex:1;background:#f0f8f2;border-radius:10px;padding:8px;text-align:center}
+#demo .d-nums b{display:block;font-size:24px;color:#0f5a32}#demo .d-nums span{font-size:12px}
+#demo .d-sl{margin:6px 18px;padding:0;line-height:1.9}
+#demo-wrap{padding:22px 0 8px}
+</style></head><body><nav><div class="wrap"><a class="logo" href="#top">AI<i>ART</i></a><a class="btn" href="#demo-wrap">جرّب الفريق</a></div></nav>
+<header class="hero" id="top"><div class="wrap" style="display:block;padding-bottom:6px">
+<span class="eyebrow">فريق تسويق كامل بالذكاء الاصطناعي</span>
+<h1 style="font-size:30px;line-height:1.4;margin:6px 0">اختار مجالك، وشوف الفريق بيشتغل.</h1>
+<p class="lead">اكتب اسم بيزنسك، واستلم خطة الشهر على شاشة شبه واتساب، ووافق أو عدّل أو امسح، وشوف المحتوى الفعلي بيتكتب قدامك.</p></div></header>
+<section id="demo-wrap"><div class="wrap"><div id="demo"></div></div></section>
+<section id="team"><div class="wrap">
+<span class="eyebrow">٨ وكلاء، فريق واحد</span>
+<h2>اتعرف على الفريق</h2>
+<p class="lead">كل وكيل له دور واضح وبيسلّم شغله للي بعده. المدير هو الوحيد اللي بيكلمك.</p>
+<div class="grid ag">
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">١</span><div><h3>مدير التسويق</h3><span class="en">Marketing Manager</span></div></div>
+  <p>الراس الكبير. هو الوحيد اللي بيكلم المالك، وعلى واتساب بس. بيلم شغل كل الفريق ويعرضه عليك.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> رسايل واتساب فيها معاينة واضحة، وملخص أسبوعي للي اتوافق عليه واتنفذ.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٢</span><div><h3>مخطط التسويق الاستراتيجي</h3><span class="en">Strategic Marketing Planner</span></div></div>
+  <p>بيعمل بحث على السوق كل شهر، ويذاكر الشريحة المستهدفة، وبيركز على المناسبات والمواسم.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> خطة تسويق شهرية مبنية على السوق والمناسبات، تتعرض عليك قبل أي تنفيذ.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٣</span><div><h3>مصمم الجرافيك</h3><span class="en">Graphic Designer</span></div></div>
+  <p>فاهم الهوية البصرية بتاعتك كويس. مش بيبدأ غير بعد ما توافق على الخطة.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> تصاميم السوشيال والعروض والمناسبات بنفس هويتك، كل تصميم يتعرض عليك.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٤</span><div><h3>محرر الفيديو</h3><span class="en">Video Editor</span></div></div>
+  <p>بيحوّل الخطة لفيديوهات وريلز قصيرة بنفس الهوية.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> فيديوهات وريلز جاهزة للمراجعة قبل النشر.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٥</span><div><h3>أخصائي السوشيال ميديا</h3><span class="en">Social Media Specialist</span></div></div>
+  <p>بيجهّز الكابشنز والهاشتاجات ومواعيد النشر وينشر بعد موافقتك.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> جدول نشر وبوستات مكتوبة، وبتتنشر بعد الموافقة.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٦</span><div><h3>خدمة العملاء</h3><span class="en">Customer Support</span></div></div>
+  <p>بيرد على العملاء من قاعدة معرفة (Knowledge Base) إنت اللي اعتمدتها. أي حاجة برا القاعدة بتتحول ليك.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> ردود على أسئلة العملاء، وتحويل ليك للحالات الحساسة أو الاستثنائية.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٧</span><div><h3>مشتري الإعلانات</h3><span class="en">Media Buyer</span></div></div>
+  <p>مربوط بحساب الإعلانات بتاعك. بيقترح الحملات والميزانية والاستهداف ومش بيصرف غير بموافقتك.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> حملات إعلانية مقترحة بميزانية واضحة، وتقرير عن اللي اشتغل.</p>
+</article>
+
+<article class="agent">
+  <div class="agent-top"><span class="agent-ico" aria-hidden="true">٨</span><div><h3>أخصائي SEO</h3><span class="en">SEO Agent</span></div></div>
+  <p>بيشتغل على ظهورك في جوجل: كلمات البحث والمقالات وصفحات الخدمات.</p>
+  <p class="out"><b>اللي بيخرج منه:</b> كلمات مستهدفة، مقالات وصفحات محسّنة، وملاحظات على موقعك.</p>
+</article></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<span class="eyebrow">خطوة بخطوة</span>
+<h2>إزاي بيشتغل</h2>
+<p class="lead">دورة شهرية بسيطة. وإنت بتدخلها من الموبايل في أي وقت.</p>
+<ol class="steps"><li><span class="num">١</span><div><h3>الخطة</h3><p>المخطط بيعمل بحث الشهر ويقترح خطة تسويق. المدير يبعتها لك على واتساب.</p></div></li>
+<li><span class="num">٢</span><div><h3>موافقتك</h3><p>توافق، تعدّل، أو تمسح. من الموبايل، في أي وقت.</p></div></li>
+<li><span class="num">٣</span><div><h3>التنفيذ</h3><p>المصمم والمحرر والسوشيال وSEO بيشتغلوا على اللي وافقت عليه بس.</p></div></li>
+<li><span class="num">٤</span><div><h3>المعاينة</h3><p>كل تصميم وفيديو وبوست يتعرض عليك الأول. موافقة تانية قبل النشر.</p></div></li>
+<li><span class="num">٥</span><div><h3>النشر والمتابعة</h3><p>بعد الموافقة بينشر ويرد على العملاء، والخدمة بتحوّلك أي حالة حساسة.</p></div></li></ol>
+</div></section>
+
+<section><div class="wrap"><div class="honest">
+<span class="eyebrow">من غير مبالغة</span>
+<h2>اللي بنقوله وبنلتزم بيه</h2>
+<ul>
+<li>مفيش وعود بأرقام مبيعات ولا نتايج مضمونة. التسويق بيعتمد على بيزنسك وسوقك.</li>
+<li>كل رد على العملاء بيطلع من قاعدة معرفة إنت اعتمدتها. أي سؤال برا القاعدة أو أي شكوى حساسة بتتحول ليك.</li>
+<li>في المجالات الحساسة (طبي، قانوني، مالي، عقاري) الفريق بيفضل في حدود التعريف والمواعيد، ومش بيدّي استشارة.</li>
+<li>الإعلانات مش بتتصرف فلوسها من غير موافقتك على الميزانية.</li>
+</ul></div></div></section>
+
+<footer><div class="wrap">AIART · فريق تسويق بالذكاء الاصطناعي · كل خطوة بموافقتك</div></footer><script>(()=>{var D=[{id:"rest",name:"مطعم / كافيه",rel:["ramadan","fitr","adha","mothers","valentine","newyear"],rhythm:"الخميس والجمعة هما الويك إند في مصر، وده الوقت اللي الناس بتقرر فيه هتاكل فين",posts:[["عرض الغدا",`{w}{c}.. {n} جهّز لك عرض الغدا: طبق رئيسي + سلطة + مشروب في عرض واحد.
+جرّبه قبل ما ينتهي، والطاولات بتتحجز على واتساب.
+📍 {n}{c}
+💬 ابعتلنا واحجز طاولتك.`,"#مطاعم #غدا #ويك_اند"],["طبق الشيف",`أكتر سؤال بيتسأل عندنا: إيه أحسن طبق؟
+الإجابة عند الشيف.. طبق الأسبوع {w} بخامات بتتجهز الصبح وبنفس الوصفة كل مرة.
+جربته ولا لسه؟ قولنا في الكومنتات 👇`,"#طبق_الأسبوع #مطاعم"]],reels:[["جولة في المطبخ","تعرف الطبق ده بيتحضر إزاي؟","لقطة قريبة للخامات على الرخامة — «كل يوم الصبح بنبدأ من هنا»","الشيف بيقطع ويسوّي بسرعة — «مفيش حاجة جاهزة عندنا»","الطبق بيتحط على الطاولة وفيه بخار — «وده طبق {w}»","اسم {n} والعنوان على الشاشة — «{n}{c}.. نستناك»"],["سؤال وجواب","أكتر سؤال بنتسأله في {n}:","صاحب المكان بيبص للكاميرا — «بتفتحوا لحد امتى؟»","لقطة للافتة المواعيد — «كل يوم من الظهر لحد آخر الليل»","لقطة الطاولات الفاضية والمليانة — «والحجز على واتساب»","لوجو {n} — «احجز طاولتك دلوقتي»"]],design:[["عرض {w}","طبق رئيسي + مشروب في عرض واحد من {n}{c}","صورة قريبة للطبق من فوق على خلفية داكنة، العنوان فوق بخط كبير، لوجو {n} أسفل الركن","بوست مربع + ستوري"],["منيو الأسبوع","أطباق الأسبوع من {n} — احجز طاولتك","قائمة مرتبة بالأطباق بخط واضح وصور صغيرة، ألوان دافية","ستوري عمودي"]],ad:[["ناس من ١٨ لـ ٤٥ سنة ساكنين قريب من المطعم{c}، مهتمين بالأكل والخروجات","١٥٠","٧","جرّب عرض {w} عند {n}{c}. طبق رئيسي + مشروب في عرض واحد. احجز طاولتك على واتساب.","عرض {w} عند {n}","ابعت رسالة على واتساب"]],articles:[["أحسن مطعم{c}: إزاي تختار مكان الخروجة الجاية","أحسن مطعم{c}","اختار على حسب نوع الأكل اللي عايزه","اتأكد من المنيو والمواعيد قبل ما تروح","احجز قبل الزحمة","أسئلة شائعة عن {n}"],["منيو {n}: تطلب إيه أول مرة؟","منيو {n}","الأطباق الرئيسية","المقبلات والحلويات","المشروبات","إزاي تحجز طاولة"]]},{id:"clinic",name:"عيادة طبية",rel:["school","summer","ramadan"],rhythm:"تغيّر الفصول بيزوّد أسئلة الناس عن الحساسية والبرد، وده وقت مناسب لمحتوى توعية بسيط",posts:[["نصيحة قبل الكشف",`{w}.. قبل ما تيجي العيادة جهّز الحاجات دي:
+١) اكتب الأعراض ومن إمتى بدأت
+٢) هات أي تحاليل أو أشعة قديمة
+٣) اكتب الأدوية اللي بتاخدها
+كده الدكتور بيوفر وقت الكشف وبتاخد وقتك كامل.
+للحجز: ابعت رسالة لعيادة {n}{c}.
+⚠️ المحتوى توعوي ومش بديل للكشف.`,"#صحة #عيادة #توعية"],["مواعيد الحجز",`بنوضّح مواعيد {n}{c}:
+الحجز بيتم مسبقًا على واتساب عشان نقلل الانتظار.
+ابعتلنا اسمك والتخصص المطلوب وهنرد عليك بأقرب ميعاد.
+ملحوظة: الرسايل مش بتغني عن الكشف الطبي.`,"#حجز #عيادة"]],reels:[["قبل أول زيارة","عندك أول زيارة للعيادة؟ خد ٣٠ ثانية:","لقطة لباب العيادة والاستقبال — «أول حاجة: احجز مسبقًا»","لقطة ورقة أعراض مكتوبة — «اكتب أعراضك قبل ما تيجي»","لقطة ملف تحاليل — «هات أي تحاليل قديمة»","لوجو {n} — «{n}{c}.. الحجز على واتساب»"],["إجابة سؤال شائع","سؤال بيتسأل كتير: الكشف بياخد قد إيه؟","الدكتور بيبص للكاميرا — «بيختلف حسب الحالة»","لقطة تجهيز الكشف — «بنخصص وقت كافي لكل مريض»","لقطة الاستقبال — «والحجز المسبق بيقلل الانتظار»","لوجو {n} — «احجز على واتساب»"]],design:[["{w}: جهّز لزيارتك","٣ حاجات تجيبها معاك للكشف — عيادة {n}{c}","إنفوجرافيك بسيط بـ٣ أيقونات (ورقة أعراض، تحاليل، أدوية) على خلفية فاتحة بلون العيادة","بوست مربع"],["مواعيد العيادة","احجز مسبقًا على واتساب","جدول أيام ومواعيد واضح بخط كبير، لوجو {n}","ستوري"]],ad:[["ناس من ٢٥ لـ ٥٥ سنة في المنطقة المحيطة بالعيادة{c}","١٠٠","١٠","احجز كشفك في {n}{c} من غير انتظار طويل. ابعت رسالة على واتساب واختار أقرب ميعاد.","احجز كشفك في {n}","ابعت رسالة على واتساب"]],articles:[["إزاي تجهّز لأول زيارة للدكتور","تجهيز للكشف الطبي","إيه اللي تكتبه قبل الكشف","التحاليل والأشعة اللي تجيبها","أسئلة تسألها للدكتور","إزاي تحجز في {n}"],["الفرق بين الكشف والاستشارة","كشف واستشارة","الكشف العادي","الاستشارة","الكشف المنزلي ولا العيادة","أسئلة شائعة"]]},{id:"dental",name:"عيادة أسنان",rel:["school","summer","ramadan","fitr"],rhythm:"الناس بتفتكر أسنانها قبل المناسبات والأفراح، وده وقت مناسب للتعريف بالخدمات من غير وعود نتيجة",posts:[["روتين الأسنان",`{w}.. روتين بسيط للأسنان:
+• فرشة مرتين في اليوم
+• خيط الأسنان مرة
+• كشف دوري عند الدكتور
+ولو عندك ألم أو حساسية متستناش.
+للحجز في {n}{c}: ابعتلنا على واتساب.
+⚠️ المحتوى توعوي ومش بديل للكشف.`,"#أسنان #صحة_الفم"],["خدمات العيادة",`في {n}{c} بنقدم: كشف وتنظيف، حشو، علاج عصب، تقويم، وزراعة حسب تقييم الدكتور.
+كل حالة بتتقيّم الأول، والخطة والتكلفة بتتحدد بعد الكشف.
+احجز كشف من على واتساب.`,"#عيادة_أسنان"]],reels:[["إزاي تفرش صح","بتفرش أسنانك غلط؟ شوف الطريقة:","لقطة فرشة وسنان ميكرو — «ميلها ٤٥ درجة على اللثة»","حركة دائرية بسيطة — «حركات صغيرة مش جامدة»","لقطة اللسان — «متنساش اللسان»","لوجو {n} — «{n}{c}.. للحجز راسلنا»"],["جولة في العيادة","تعالى نوريك العيادة من جوه:","الاستقبال وغرفة الانتظار — «استقبال مريح»","لقطة جهاز التعقيم — «تعقيم لكل مريض»","لقطة غرفة الكشف — «كشف هادي»","لوجو {n} — «احجز دلوقتي»"]],design:[["{w}: كشف الأسنان الدوري","إحنا في {n}{c} — احجز كشفك","ابتسامة بسيطة بدون قبل وبعد، خلفية فاتحة، أيقونة سن","بوست مربع"],["٣ عادات لأسنان أنضف","فرشة، خيط، كشف دوري","٣ أيقونات متجاورة وخط واضح","كاروسيل"]],ad:[["ناس من ٢٠ لـ ٥٠ سنة قريب من العيادة{c}، مهتمين بالتجميل والعناية","١٢٠","١٠","احجز كشف أسنان في {n}{c}. الدكتور بيقيّم حالتك الأول وبعدين بيحدد الخطة. ابعت رسالة على واتساب.","احجز كشف في {n}","ابعت رسالة على واتساب"]],articles:[["إمتى تروح لدكتور الأسنان؟","كشف أسنان","علامات لازم تشوف دكتور","الفرق بين التنظيف والحشو","أسئلة عن التقويم","حجز في {n}"],["إزاي تتعامل مع حساسية الأسنان","حساسية الأسنان","أسبابها الشائعة","نصايح للتخفيف","إمتى تروح الدكتور","أسئلة شائعة"]]},{id:"gym",name:"جيم / لياقة",rel:["newyear","summer","ramadan"],rhythm:"بداية الشهر والسنة وقبل الصيف هي أوقات الناس بتبدأ فيها نظام جديد",posts:[["ابدأ من النهاردة",`{w}.. مش لازم تستنى الشهر الجاي.
+في {n}{c} المدرب بيحدد لك برنامج على مستواك من أول يوم.
+تعالى جرّب حصة وشوف المكان.
+💬 ابعتلنا على واتساب واحجز حصة تجريبية.
+⚠️ النتيجة بتختلف من شخص لشخص.`,"#جيم #لياقة"],["مواعيد الحصص",`جدول الحصص في {n}{c}:
+صباحًا — كارديو
+مساءً — تمارين مقاومة
+ويك إند — حصة جماعية
+المواعيد ممكن تتغير، اسأل على واتساب.`,"#حصص #جيم"]],reels:[["حصة في دقيقة","لو بتبدأ لأول مرة، دي أول ٣٠ ثانية:","المدرب بيرحب بالمشترك — «أول حاجة: بنسمع هدفك»","لقطة تسخين خفيف — «بنبدأ تسخين»","لقطة تمرين بسيط — «تمارين على مستواك»","لوجو {n} — «{n}{c}.. حصة تجريبية»"],["جولة في الجيم","شوف الأجهزة من جوه {n}:","لقطة بانوراما للأجهزة","لقطة منطقة الأوزان","لقطة غرفة الحصص","لوجو {n} — «تعالى جرّب»"]],design:[["{w}: ابدأ دلوقتي","حصة تجريبية في {n}{c}","مشترك بيتمرن (صورة حقيقية من الجيم) وعنوان كبير بلون الجيم","بوست مربع"],["جدول الحصص","حصص الأسبوع في {n}","جدول واضح بالأيام والأوقات","ستوري"]],ad:[["ناس من ١٨ لـ ٤٠ سنة قريب من الجيم{c}، مهتمين باللياقة","١٣٠","٧","حصة تجريبية في {n}{c}. المدرب بيحدد برنامج مناسب لمستواك. ابعت رسالة على واتساب.","جرّب حصة في {n}","ابعت رسالة على واتساب"]],articles:[["إزاي تبدأ الجيم لأول مرة","بداية الجيم","حدد هدفك","اختار جدول مناسب","التغذية الأساسية","حصة تجريبية في {n}"],["الفرق بين كارديو وتمارين المقاومة","كارديو ومقاومة","الكارديو","المقاومة","إزاي تجمع بينهم","أسئلة شائعة"]]},{id:"realestate",name:"عقارات",rel:["summer","newyear"],rhythm:"الناس بتقارن بين المشاريع على مدار السنة، فأهم حاجة معلومات واضحة وسريعة",posts:[["وحدة متاحة",`متاح للعرض{c}: وحدة {w}.
+التفاصيل (المساحة، الطابق، نظام السداد) بتتبعت على واتساب بعد التأكد من التوافر.
+اطلب معاينة مع {n}.
+⚠️ الأسعار والتوافر بيتأكدوا مع المبيعات.`,"#عقارات #معاينة"],["نصيحة قبل الشراء",`٣ أسئلة اسألها قبل ما تشتري وحدة:
+١) الوحدة مسجلة؟
+٢) إيه مواعيد الاستلام؟
+٣) إيه مصاريف الصيانة؟
+في {n}{c} بنجاوب على ده كله قبل أي خطوة.`,"#عقارات #نصايح"]],reels:[["جولة في الوحدة","جولة سريعة في وحدة متاحة:","لقطة المدخل والريسبشن","لقطة الأوض والمطبخ","لقطة البلكونة","لوجو {n} — «للمعاينة راسلنا»"],["٣ حاجات للمعاينة","هتعاين وحدة؟ شوف ٣ حاجات:","لقطة الحيطان والسقف — «افحص الرطوبة»","لقطة الكهربا والسباكة — «جرب المحابس»","لقطة النور الطبيعي — «اتأكد من الإضاءة»","لوجو {n} — «{n}{c}»"]],design:[["وحدة متاحة للمعاينة","التفاصيل على واتساب — {n}{c}","صورة الوحدة بانوراما وسطر بيانات واضح","بوست مربع"],["أسئلة قبل الشراء","٣ أسئلة لازم تسألها","٣ بنود مرقمة على خلفية بسيطة","كاروسيل"]],ad:[["ناس من ٢٨ لـ ٥٥ سنة في المنطقة{c} مهتمين بالعقارات","١٦٠","١٠","وحدات متاحة للمعاينة مع {n}{c}. ابعت رسالة واحصل على التفاصيل ونظام السداد.","وحدات متاحة للمعاينة","ابعت رسالة على واتساب"]],articles:[["إزاي تختار المنطقة المناسبة لشراء شقة","شراء شقة{c}","الميزانية","الموقع والخدمات","المطور والمستندات","معاينة مع {n}"],["أسئلة قبل شراء وحدة تحت الإنشاء","شراء وحدة تحت الإنشاء","الترخيص","الاستلام","السداد","أسئلة شائعة"]]},{id:"store",name:"متجر إلكتروني",rel:["blackfriday","mothers","ramadan","fitr","newyear","school"],rhythm:"العروض الموسمية ورسائل الاستفسار عن الشحن والاستبدال بتتكرر كتير في المتاجر الأونلاين",posts:[["منتج الأسبوع",`منتج الأسبوع في {n}: {w}.
+المقاس واللون متاحين على الموقع، والشحن لحد باب البيت.
+اطلب من لينك البروفايل أو ابعتلنا واتساب.
+⚠️ الأسعار والمخزون بيتحدثوا على الموقع.`,"#تسوق #عروض"],["الاستبدال",`سياسة الاستبدال في {n}:
+تقدر تبدّل المنتج لو في مشكلة حسب سياسة المتجر.
+ابعتلنا رقم الطلب وصورة المنتج وهنراجع.
+(السياسة الكاملة على الموقع.)`,"#استبدال #متجر"]],reels:[["فتح علبة","فتح علبة منتج من {n}:","لقطة علبة الشحن قبل الفتح","لقطة فتح العلبة وإظهار المنتج","لقطة قريبة للمنتج والتفاصيل","لوجو {n} — «اطلب من اللينك»"],["إزاي تطلب","عايز تطلب من {n}؟ ٣ خطوات:","اختار المنتج على الموقع","اكتب العنوان وطريقة الدفع","استنى مكالمة التأكيد","لوجو {n} — «اطلب دلوقتي»"]],design:[["{w}: عرض من {n}","تفاصيل العرض على الموقع","منتج على خلفية ملونة وسعر واضح (من الأسعار الفعلية للعرض)","بوست مربع"],["منتج الأسبوع","متاح للطلب الآن","صورة المنتج وإطار بلون البراند","ستوري"]],ad:[["ناس من ١٨ لـ ٤٥ سنة في مصر مهتمين بالتسوق الأونلاين","١٤٠","٧","{w} عند {n}. اطلب من الموقع والشحن لحد البيت. المخزون محدود حسب المتاح.","{w} عند {n}","تسوق الآن"]],articles:[["إزاي تختار المقاس الصح أونلاين","اختيار المقاس","جدول المقاسات","نصايح القياس","الاستبدال لو المقاس غلط","تسوق من {n}"],["دليل الهدايا حسب الميزانية","هدايا","هدايا بسيطة","هدايا متوسطة","هدايا مميزة","اطلب من {n}"]]},{id:"salon",name:"صالون / مركز تجميل",rel:["fitr","adha","summer","valentine","mothers"],rhythm:"الناس بتحجز قبل الأفراح والأعياد، وده وقت مناسب للتعريف بالخدمات",posts:[["حجز قبل المناسبة",`{w}.. احجزي موعدك مبكرًا في {n}{c}.
+خدمات الشعر والبشرة والمكياج بمواعيد محددة عشان متستنيش.
+💬 ابعتي على واتساب واختاري ميعادك.
+⚠️ النتيجة بتختلف حسب نوع الشعر والبشرة.`,"#صالون #تجميل"],["قبل وبعد",`نشارك صور قبل وبعد بموافقة صاحبة الصورة بس.
+عايزة تشوفي أعمال {n}؟ ابعتي لنا ونرسلك ألبوم الأعمال.`,"#أعمال #صالون"]],reels:[["تجهيز عروسة","تجهيز لمناسبة من الألف للياء:","لقطة الاستقبال والاستشارة","لقطة العمل على الشعر","لقطة المكياج","لوجو {n} — «{n}{c}»"],["نصيحة للشعر","نصيحة سريعة للعناية بالشعر:","لقطة الشعر الجاف","لقطة الماسك","لقطة التجفيف الخفيف","لوجو {n} — «احجزي موعد»"]],design:[["{w}: احجزي موعدك","مواعيد محدودة — {n}{c}","صورة صالون هادئة بإضاءة دافية","بوست مربع"],["خدماتنا","شعر، بشرة، مكياج","ثلاث أيقونات","كاروسيل"]],ad:[["سيدات من ٢١ لـ ٤٥ سنة في المنطقة{c}","١٢٠","٧","احجزي موعدك في {n}{c}. المواعيد محدودة {w}. ابعتي رسالة على واتساب.","احجزي موعدك دلوقتي","ابعتي رسالة على واتساب"]],articles:[["إزاي تجهّزي بشرتك قبل المكياج","تجهيز البشرة للمكياج","الغسيل والترطيب","البرايمر","نصايح للمناسبات","احجزي في {n}"],["الفرق بين أنواع الاستشوار","استشوار","النوع الأول","النوع الثاني","العناية بعده","أسئلة شائعة"]]},{id:"courses",name:"مركز كورسات / تدريب",rel:["school","summer","newyear"],rhythm:"بداية الترم والإجازة الصيفية هي أكتر وقت الناس بتدور فيه على كورس",posts:[["كورس جديد",`دفعة جديدة في {n}{c}: {w}.
+المحتوى، المحاضر، والمواعيد على واتساب.
+المقاعد محدودة حسب القاعة.
+⚠️ الشهادة حسب نوع الكورس (اسأل عن التفاصيل).`,"#كورسات #تدريب"],["اعرف المحاضر",`تعرف على محاضر الكورس: خبرته وطريقته في الشرح.
+احضر أول محاضرة وشوف بنفسك.
+احجز مكانك على واتساب.`,"#محاضر"]],reels:[["جولة في القاعة","شوف القاعة قبل ما تحجز:","لقطة القاعة","لقطة المحاضر بيشرح","لقطة الطلاب بيشتغلوا","لوجو {n} — «سجّل دلوقتي»"],["سؤال وجواب","أكتر سؤال: الكورس مناسب للمبتدئين؟","المحاضر بيجاوب","لقطة المنهج","لقطة نموذج تمرين","لوجو {n} — «سجّل»"]],design:[["دفعة جديدة — {w}","سجّل مكانك في {n}","عنوان الكورس واسم المحاضر وتاريخ البداية","بوست مربع"],["المنهج","أهم محاور الكورس","٤ نقاط مرتبة","كاروسيل"]],ad:[["طلاب وخريجين من ١٨ لـ ٣٥ سنة في المنطقة{c}","١٠٠","١٠","سجّل في الدفعة الجديدة من {n}{c}. المقاعد محدودة. ابعت رسالة على واتساب.","دفعة جديدة","ابعت رسالة على واتساب"]],articles:[["إزاي تختار الكورس المناسب","اختيار كورس","حدد هدفك","قارن المحتوى","اسأل عن المحاضر","سجّل في {n}"],["٥ مهارات تتعلمها السنة دي","مهارات مطلوبة","مهارة ١","مهارة ٢","مهارة ٣","كورسات {n}"]]},{id:"law",name:"مكتب محاماة",rel:["newyear"],rhythm:"الناس بتدور على معلومة قانونية مبسطة قبل ما تحجز استشارة",posts:[["معلومة قانونية عامة",`معلومة عامة: قبل ما تمضي أي عقد.. اقراه كله واسأل عن أي بند مش واضح.
+لو محتاج استشارة، احجز موعد مع مكتب {n}{c}.
+⚠️ المعلومة عامة ومش بديل عن الاستشارة القانونية.`,"#قانون #توعية"],["مواعيد الاستشارة",`حجز الاستشارة في {n}:
+ابعت نوع المسألة (عقود/أسرة/شركات) وهنحدد ميعاد.
+المكتب مش بيعطي رأي قانوني على الشات.`,"#استشارة"]],reels:[["قبل ما تمضي","عقد قدامك؟ ٣ حاجات:","لقطة عقد وقلم","لقطة بند مظلل","لقطة المحامي بيتكلم","لوجو {n} — «احجز استشارة»"],["إجراءات عامة","تأسيس شركة محتاج إيه؟ (معلومة عامة)","لقطة ملفات","لقطة مكتب","لقطة المحامي","لوجو {n} — «للاستشارة راسلنا»"]],design:[["٣ أسئلة قبل التوقيع","معلومة عامة من {n}","٣ بنود مرقمة بخلفية داكنة","كاروسيل"],["احجز استشارة","{n}{c}","أيقونة ميزان بسيطة","ستوري"]],ad:[["رجال أعمال وأصحاب شركات من ٢٨ لـ ٥٥ سنة في المنطقة{c}","١٤٠","١٠","احجز استشارة قانونية مع {n}{c}. المكتب بيحدد ميعاد مناسب لمسألتك. ابعت رسالة على واتساب.","احجز استشارة","ابعت رسالة على واتساب"]],articles:[["إيه اللي يتكتب في عقد إيجار؟ (معلومة عامة)","عقد إيجار","الأطراف","المدة","القيمة","استشارة مع {n}"],["الفرق بين الاستشارة والتوكيل","استشارة وتوكيل","الاستشارة","التوكيل","متى تحتاج كل واحد","احجز موعد"]]},{id:"account",name:"مكتب محاسبة",rel:["newyear"],rhythm:"الأفراد والشركات بتدور على شرح مبسط للمستندات والمواعيد",posts:[["مستندات مطلوبة",`ملفات تجهزها لمكتب {n}{c}: كشف حساب، فواتير، عقود.
+بنراجعها ونحدد المطلوب.
+⚠️ الأرقام والقواعد الضريبية بتتأكد مع المحاسب.`,"#محاسبة #ضرايب"],["اسأل المحاسب",`اسأل محاسبك عن أي مستند مش مفهوم.
+في {n} الاستشارة بتبدأ بموعد على واتساب.`,"#محاسبة"]],reels:[["نظّم فواتيرك","٣ طرق تنظم بيها فواتيرك:","لقطة ملف فواتير","لقطة تصوير فاتورة","لقطة جدول","لوجو {n}"],["إيه اللي نعمله","خدمات مكتب {n}:","لقطة مكتب","لقطة محاسب","لقطة اجتماع","لوجو {n} — «احجز موعد»"]],design:[["ملفات تجهزها","لمكتب {n}","٣ أيقونات (فواتير، كشف حساب، عقود)","بوست مربع"],["احجز موعد","{n}{c}","خلفية فاتحة","ستوري"]],ad:[["أصحاب مشاريع صغيرة من ٢٥ لـ ٥٥ سنة في المنطقة{c}","١٢٠","١٠","محتاج محاسب لشركتك؟ مكتب {n} بيقدم خدمات المحاسبة. ابعت رسالة وحدد ميعاد.","محاسب لشركتك؟","ابعت رسالة على واتساب"]],articles:[["إزاي تنظم دفاتر مشروعك الصغير","تنظيم الدفاتر","الفواتير","الإيرادات والمصروفات","مراجعة شهرية","خدمات {n}"],["إمتى تحتاج محاسب؟","محاسب للشركات","العلامات","الخيارات","التكلفة (بتتحدد بعد المراجعة)","احجز موعد"]]},{id:"travel",name:"شركة سياحة / سفر",rel:["summer","fitr","adha","newyear"],rhythm:"الناس بتقارن البرامج وبتسأل كتير عن المواعيد والحجز",posts:[["برنامج الأسبوع",`برنامج جديد من {n}{c}: {w}.
+التفاصيل (الفندق، المواعيد، شروط الإلغاء) على واتساب.
+⚠️ الأسعار والتوافر بيتأكدوا قبل الحجز.`,"#سفر #سياحة"],["قبل ما تسافر",`قبل ما تسافر راجع: جواز السفر ساري؟ التأشيرة مطلوبة؟ شروط الإلغاء؟
+فريق {n} بيساعدك في الأسئلة دي.`,"#سفر"]],reels:[["وجهة الأسبوع","وجهة نقترحها:","لقطة مكان","لقطة فندق","لقطة نشاط","لوجو {n}"],["حجز في ٣ خطوات","احجز رحلتك:","اختار البرنامج","ابعت بياناتك","أكد الحجز","لوجو {n}"]],design:[["برنامج {w}","من {n}{c}","صورة وجهة والتفاصيل المؤكدة فقط","بوست مربع"],["قبل السفر","قايمة تشيك","٣ نقاط","كاروسيل"]],ad:[["ناس من ٢٥ لـ ٥٥ سنة مهتمين بالسفر","١٥٠","٧","برنامج جديد من {n}. اسأل عن التفاصيل والمواعيد على واتساب.","برنامج سفر جديد","ابعت رسالة على واتساب"]],articles:[["٥ حاجات تراجعها قبل الحجز","حجز رحلة","الجواز","التأشيرة","الإلغاء","احجز مع {n}"],["إزاي تختار فندق مناسب","اختيار فندق","الموقع","المرافق","التقييمات","حجز {n}"]]},{id:"furniture",name:"معرض أثاث وديكور",rel:["summer","newyear"],rhythm:"تجهيز الشقق والزواج بيخلي الناس تسأل عن المقاسات والخامات",posts:[["مجموعة جديدة",`مجموعة جديدة في {n}{c}: {w}.
+الخامات والمقاسات والألوان متاحة، وبنوضحها على واتساب.
+⚠️ الأسعار والمواعيد بتتأكد قبل الطلب.`,"#أثاث #ديكور"],["اسأل عن المقاس",`قبل ما تشتري قيس المكان.
+ابعتلنا أبعاد الأوضة وهنقترح المناسب.`,"#مقاسات"]],reels:[["جولة في المعرض","جولة في معرض {n}:","لقطة قطعة","لقطة تفاصيل خامة","لقطة ألوان","لوجو {n}"],["إزاي تقيس","٣ خطوات لقياس المكان:","شريط قياس","تسجيل الأبعاد","إرسال لـ {n}","لوجو {n}"]],design:[["مجموعة جديدة","في {n}{c}","صورة غرفة كاملة","بوست مربع"],["اسأل عن المقاس","ابعت أبعاد المكان","أيقونة شريط قياس","ستوري"]],ad:[["ناس من ٢٥ لـ ٥٥ سنة في المنطقة{c} مهتمين بالديكور","١٤٠","١٠","مجموعات جديدة في {n}{c}. اطلب التفاصيل على واتساب.","مجموعة جديدة","ابعت رسالة على واتساب"]],articles:[["إزاي تختار أثاث غرفة المعيشة","أثاث غرفة معيشة","المساحة","الخامة","اللون","زور {n}"],["٥ أخطاء في اختيار الألوان","ألوان ديكور","١","٢","٣","{n}"]]},{id:"car",name:"مركز صيانة سيارات",rel:["summer","newyear"],rhythm:"الناس بتصين عربيتها قبل السفر والصيف",posts:[["قبل السفر",`قبل ما تسافر: فحص زيت، فرامل، كاوتش، تكييف.
+احجز ميعاد في {n}{c}.
+⚠️ التشخيص بيتم بالفحص الفعلي.`,"#صيانة #سيارات"],["مواعيد المركز",`مواعيد {n}: كل يوم من الصبح.
+ابعت موديل العربية والمشكلة وهنحجز ميعاد.`,"#مركز_صيانة"]],reels:[["فحص سريع","٣ حاجات بتشيك عليها:","لقطة الزيت","لقطة الفرامل","لقطة الكاوتش","لوجو {n}"],["جولة في الورشة","شوف مركز {n}:","لقطة الورشة","لقطة الأجهزة","لقطة الفنيين","لوجو {n}"]],design:[["قبل السفر","فحص شامل في {n}","٤ أيقونات","بوست مربع"],["احجز ميعاد","{n}{c}","خلفية بلون المركز","ستوري"]],ad:[["ملاك سيارات من ٢٥ لـ ٥٥ سنة في المنطقة{c}","١٢٠","٧","احجز ميعاد صيانة في {n}{c}. ابعت موديل العربية والمشكلة على واتساب.","احجز ميعاد صيانة","ابعت رسالة على واتساب"]],articles:[["٥ علامات إن عربيتك محتاجة صيانة","صيانة السيارة","صوت غريب","لمبة تحذير","اهتزاز","احجز في {n}"],["إزاي تحافظ على الكاوتش","العناية بالكاوتش","الضغط","التبديل","الفحص","{n}"]]},{id:"school",name:"حضانة / مدرسة خاصة",rel:["school","summer"],rhythm:"موسم التقديم بيخلي الأهالي تسأل عن الأنشطة والمصروفات",posts:[["باب التقديم",`باب التقديم مفتوح في {n}{c}: {w}.
+شروط القبول والمصروفات بتتبعت على واتساب.
+⚠️ مفيش نشر صور أطفال من غير موافقة الأهل.`,"#تقديم #مدرسة"],["يوم في الحضانة","إزاي بيعدي يوم الطفل عندنا؟ جدول بسيط على واتساب.","#حضانة"]],reels:[["جولة في المكان","شوف مكان {n}:","لقطة الفصول (من غير وجوه)","لقطة الملعب","لقطة الأنشطة","لوجو {n}"],["أسئلة الأهالي","أكتر سؤال:","إجابة","إجابة","إجابة","لوجو {n}"]],design:[["باب التقديم","{n}{c}","صورة المكان من غير أطفال","بوست مربع"],["مواعيد الزيارة","احجز زيارة","جدول","ستوري"]],ad:[["أولياء أمور من ٢٥ لـ ٤٥ سنة في المنطقة{c}","١٣٠","١٠","التقديم متاح في {n}{c}. اسأل عن الشروط والمصروفات على واتساب.","باب التقديم مفتوح","ابعت رسالة على واتساب"]],articles:[["إزاي تختار الحضانة المناسبة","اختيار حضانة","الأمان","الأنشطة","المسافة","زور {n}"],["استعداد الطفل للمدرسة","استعداد مدرسة","النوم","الاستقلالية","الكتابة","{n}"]]},{id:"software",name:"شركة برمجيات / مواقع",rel:["newyear"],rhythm:"الشركات بتدور على حلول وأمثلة شغل واضحة قبل التواصل",posts:[["مثال شغل",`مثال من شغل {n}: مشكلة العميل والحل والنتيجة الفعلية (من بيانات العميل).
+اطلب عرض توضيحي.
+⚠️ مفيش أرقام بتتنشر من غير موافقة العميل.`,"#برمجيات #مواقع"],["اسأل قبل ما تبدأ",`أسئلة قبل مشروع الموقع: الهدف؟ الميزانية؟ المحتوى؟
+في {n} بنجاوب معاك في أول مكالمة.`,"#موقع"]],reels:[["من الفكرة للموقع","مراحل المشروع:","لقطة فكرة","لقطة تصميم","لقطة إطلاق","لوجو {n}"],["عرض توضيحي","نوريك لوحة تحكم:","لقطة","لقطة","لقطة","لوجو {n}"]],design:[["مثال شغل","من {n}","لقطة شاشة مشروع","بوست مربع"],["اطلب عرض","{n}","أيقونة","ستوري"]],ad:[["أصحاب شركات من ٢٥ لـ ٥٥ سنة","١٦٠","١٠","محتاج موقع أو تطبيق؟ اطلب عرض توضيحي من {n}.","اطلب عرض توضيحي","ابعت رسالة"]],articles:[["إزاي تختار شركة برمجيات","اختيار شركة برمجيات","الأعمال السابقة","التواصل","العقد","{n}"],["إيه الفرق بين موقع وتطبيق","موقع وتطبيق","الموقع","التطبيق","الاختيار","{n}"]]}];var x=[{id:"realestate",name:"عقارات",rel:["summer","newyear"],rhythm:"اللي بيشتري وحدة بيقارن بين كذا مشروع قبل ما يتصل، فالمعلومة الواضحة والسريعة هي اللي بتجيب المكالمة",posts:[["وحدة متاحة للمعاينة",`وحدة متاحة للمعاينة{c} {w}.
+• المساحة والطابق وسنة التسليم بتتبعت على واتساب
+• نظام السداد بيتحدد مع فريق المبيعات
+• المعاينة بميعاد مسبق
+اطلب التفاصيل من {n} وهنحدد لك ميعاد يناسبك.
+⚠️ التوافر والأسعار بيتأكدوا مع المبيعات قبل أي التزام.`,"#عقارات #معاينة #شقق"],["٣ أسئلة قبل ما تشتري",`قبل ما تمضي عقد شراء، اسأل المطور أو المسوّق ٣ أسئلة:
+١) الوحدة مسجلة ومستنداتها كاملة؟
+٢) إيه ميعاد الاستلام الفعلي بالعقد؟
+٣) إيه مصاريف الصيانة والخدمات بعد الاستلام؟
+في {n}{c} بنجاوب على الأسئلة دي بالمستندات قبل أي خطوة.`,"#نصايح_عقارية #عقارات"]],reels:[["جولة في وحدة متاحة","تعالى نوريك الوحدة قبل ما تروح:","مدخل العمارة ثم باب الشقة — «من برا لجوه في ٣٠ ثانية»","الريسبشن ثم المطبخ بحركة بطيئة — «المساحة والتقسيم واضحين»","البلكونة والإطلالة — «ودي الإضاءة الطبيعية»","لوجو {n} والرقم — «للمعاينة ابعتلنا على واتساب»"],["٣ حاجات تفحصها في المعاينة","هتعاين وحدة؟ افحص ٣ حاجات:","لقطة قريبة للسقف والحيطان — «دور على أي رطوبة أو شروخ»","فتح الحنفيات ومفاتيح الكهربا — «جرّب كل حاجة»","لقطة الشباك والإضاءة — «شوف الإضاءة الطبيعية الصبح»","لوجو {n} — «{n}{c}.. نرافقك في المعاينة»"]],design:[["وحدة متاحة للمعاينة","التفاصيل على واتساب — {n}{c}","صورة بانوراما للريسبشن بإضاءة طبيعية، شريط سفلي فيه (المساحة · الطابق · التسليم) من بيانات الوحدة الفعلية","بوست مربع + ستوري"]],ad:[["ناس من ٢٨ لـ ٥٥ سنة في المنطقة{c}، مهتمين بشراء العقارات أو الاستثمار العقاري","١٦٠","١٠","وحدات متاحة للمعاينة مع {n}{c}. اطلب التفاصيل ونظام السداد على واتساب وحدد ميعاد معاينة.","وحدات متاحة للمعاينة","ابعت رسالة على واتساب"]],articles:[["إزاي تختار المنطقة المناسبة لشراء شقة","شراء شقة{c}","حدد ميزانيتك وطريقة السداد","قارن الموقع والخدمات القريبة","اتأكد من المطور والمستندات","احجز معاينة مع {n}"],["أسئلة تسألها قبل شراء وحدة تحت الإنشاء","شراء وحدة تحت الإنشاء","الترخيص والتسجيل","ميعاد الاستلام بالعقد","نظام السداد والتأخير","أسئلة شائعة"]]},{id:"store",name:"متجر إلكتروني",rel:["blackfriday","mothers","ramadan","fitr","newyear","school"],rhythm:"الزباين بتسأل كتير عن المقاس والشحن والاستبدال قبل ما تطلب",posts:[["عرض {w}",`{w} في {n}: عرض على منتجات مختارة.
+• الشحن لحد باب البيت
+• الدفع عند الاستلام (لو متاح عندكم)
+• استبدال حسب سياسة المتجر
+العروض والمخزون بيتحدثوا على الموقع، اطلب من اللينك في البروفايل.
+💬 أي استفسار عن المقاس ابعتلنا.`,"#تسوق #عروض #شحن"],["إزاي تختار المقاس",`أكتر سؤال بيجينا: «المقاس ده هيبقى مظبوط؟»
+قيس أحسن قطعة عندك واقارنها بجدول المقاسات على الصفحة. ولو متردد ابعتلنا قياساتك وهنرشح لك.
+{n} — بنساعدك تختار صح من أول مرة.`,"#مقاسات #تسوق"]],reels:[["فتح علبة من {n}","أول ما توصلك الطلبية:","العلبة على الباب ثم فتحها — «التغليف بيتجهز بعناية»","إخراج المنتج وتقريب لتفاصيل الخامة — «شوف الخامة من قريب»","تجربة المنتج أو استخدامه — «ده شكله على الاستخدام الفعلي»","لوجو {n} — «اطلب من اللينك في البروفايل»"],["٣ خطوات للطلب","عايز تطلب من {n}؟ ٣ خطوات بس:","لقطة شاشة الموقع واختيار المنتج — «اختار منتجك»","لقطة كتابة العنوان واختيار الدفع — «اكتب عنوانك»","لقطة رسالة تأكيد الطلب — «هنكلمك نأكد»","لوجو {n} — «اطلب دلوقتي»"]],design:[["{w} من {n}","عروض على منتجات مختارة — التفاصيل على الموقع","المنتج على خلفية بلون البراند مع شارة العرض وسعر العرض الفعلي من المتجر (من غير أرقام مخترعة)","بوست مربع + ستوري"]],ad:[["ناس من ١٨ لـ ٤٥ سنة في مصر، مهتمين بالتسوق الأونلاين","١٤٠","٧","{w} عند {n}. اطلب من الموقع والشحن لحد باب البيت. العروض حسب المخزون المتاح.","{w} عند {n}","تسوق الآن"]],articles:[["إزاي تختار المقاس الصح وإنت بتشتري أونلاين","اختيار المقاس","قيس أحسن قطعة عندك","قارن بجدول المقاسات","اسأل عن سياسة الاستبدال","تسوق من {n}"],["دليل هدايا حسب الميزانية","أفكار هدايا","هدايا بسيطة","هدايا متوسطة","هدايا مميزة","اطلب من {n}"]]},{id:"salon",name:"صالون / مركز تجميل",rel:["fitr","adha","summer","valentine","mothers"],rhythm:"الحجز بيزيد قبل الأفراح والأعياد، فالميعاد المبكر هو اللي بيحجز لك",posts:[["احجزي موعدك بدري",`{w}.. المواعيد في {n}{c} بتتحجز بدري.
+خدمات الشعر والبشرة والمكياج بمواعيد محددة عشان متستنيش.
+💬 ابعتي لنا على واتساب نوع الخدمة واليوم اللي يناسبك.
+⚠️ النتيجة بتختلف حسب نوع الشعر والبشرة.`,"#صالون #تجميل #حجز"],["أعمالنا",`بنشارك صور قبل وبعد بموافقة صاحبة الصورة بس.
+عايزة تشوفي أعمال {n} قبل ما تحجزي؟ ابعتي لنا وهنبعتلك ألبوم الأعمال.`,"#أعمال #صالون"]],reels:[["تجهيز من الألف للياء","تجهيز لمناسبة من أول ما تدخلي:","الاستقبال والاستشارة مع الخبيرة — «بنسمع الأول»","تجهيز الشعر بحركة سريعة — «تسريحة على حسب شكل الوش»","المكياج الهادي — «مكياج يظهر ملامحك»","لوجو {n} — «احجزي على واتساب»"],["نصيحة سريعة للشعر","نصيحة سريعة للعناية بالشعر:","لقطة قريبة لشعر جاف — «الجفاف بيبان في الأطراف»","وضع ماسك مرطب — «ماسك مرة في الأسبوع»","تجفيف بدرجة حرارة هادية — «قللي الحرارة»","لوجو {n} — «للاستشارة راسلينا»"]],design:[["{w}: احجزي موعدك","مواعيد محدودة في {n}{c}","صورة هادية للصالون بإضاءة دافية وزر حجز كبير","بوست مربع + ستوري"]],ad:[["سيدات من ٢١ لـ ٤٥ سنة في المنطقة{c}، مهتمات بالتجميل","١٢٠","٧","احجزي موعدك في {n}{c}. المواعيد بتتحجز بدري {w}. ابعتي رسالة على واتساب.","احجزي موعدك","ابعتي رسالة على واتساب"]],articles:[["إزاي تجهزي بشرتك قبل المكياج","تجهيز البشرة للمكياج","نظفي بلطف","رطبي","استخدمي برايمر مناسب","احجزي في {n}"],["العناية بالشعر بعد الصبغة","العناية بالشعر المصبوغ","شامبو بدون كبريتات","ماسك أسبوعي","تقليل الحرارة","أسئلة شائعة"]]},{id:"courses",name:"مركز كورسات / تدريب",rel:["school","summer","newyear"],rhythm:"بداية الترم والإجازة بيزودوا بحث الناس عن كورس جديد",posts:[["دفعة جديدة",`دفعة جديدة في {n}{c}: {w}.
+• المحاور والمحاضر والمواعيد على واتساب
+• المقاعد محدودة حسب سعة القاعة
+• أول محاضرة تعارف تقدر تحضرها وتحكم
+⚠️ الشهادة والمعادلة حسب نوع الكورس، اسأل عن التفاصيل.`,"#كورسات #تدريب #تعلم"],["اتعرف على المحاضر",`قبل ما تسجل.. اتعرف على المحاضر: خبرته، طريقته في الشرح، وإيه اللي هتخرج بيه.
+احجز مكانك في {n}{c} وابعتلنا على واتساب.`,"#محاضر #كورس"]],reels:[["جولة في القاعة","شوف القاعة قبل ما تسجل:","القاعة فاضية بإضاءة كاملة — «ده المكان»","المحاضر بيشرح على السبورة — «شرح بسيط»","الطلاب بيشتغلوا على تمرين — «تطبيق عملي»","لوجو {n} — «سجل مكانك على واتساب»"],["الكورس مناسب للمبتدئين؟","أكتر سؤال بنتسأله:","المحاضر بيبص للكاميرا — «بنبدأ من الصفر لو محتاج»","لقطة المنهج مقسم لمراحل","لقطة تمرين بسيط","لوجو {n} — «احجز مكانك»"]],design:[["دفعة جديدة — {w}","سجّل مكانك في {n}","عنوان الكورس واسم المحاضر وتاريخ البداية على خلفية بلون المركز","بوست مربع"]],ad:[["طلاب وخريجين من ١٨ لـ ٣٥ سنة في المنطقة{c}","١٠٠","١٠","سجّل في الدفعة الجديدة من {n}{c}. المقاعد محدودة. اسأل عن المحاور والمواعيد على واتساب.","دفعة جديدة","ابعت رسالة على واتساب"]],articles:[["إزاي تختار الكورس المناسب ليك","اختيار كورس","حدد هدفك الأول","قارن المحتوى والمحاضر","اسأل عن أسلوب التقييم","سجّل في {n}"],["مهارات تتعلمها السنة دي","مهارات مطلوبة","مهارة التواصل","مهارة التحليل","مهارة استخدام الأدوات","كورسات {n}"]]},{id:"law",name:"مكتب محاماة",rel:["newyear"],rhythm:"الناس بتدور على معلومة قانونية مبسطة قبل ما تحجز استشارة، من غير ما تتوقع رأي نهائي على الشات",posts:[["معلومة عامة قبل التوقيع",`معلومة قانونية عامة: قبل ما توقّع على أي عقد، اقراه كله واسأل عن أي بند مش واضح.
+لو محتاج استشارة، احجز موعد مع مكتب {n}{c}.
+⚠️ المحتوى للتوعية العامة فقط ومش استشارة قانونية.`,"#قانون #توعية قانونية"],["حجز الاستشارة",`بنوضّح إزاي تحجز استشارة في {n}:
+١) ابعت نوع المسألة بشكل عام (عقود/أسرة/شركات)
+٢) هنحدد ميعاد مناسب
+٣) هات المستندات معاك
+المكتب مش بيعطي رأي قانوني على الشات، الاستشارة بتتم في الميعاد.`,"#استشارة_قانونية"]],reels:[["قبل ما تمضي عقد","عقد قدامك؟ ٣ حاجات قبل التوقيع:","عقد على مكتب وقلم — «اقراه كله»","بند مظلل بالأصفر — «اسأل عن أي بند مش واضح»","لقطة المحامي بيبص للكاميرا — «احتفظ بنسخة موقعة»","لوجو {n} — «للاستشارة احجز ميعاد»"],["أنهي مستندات تجيبها للاستشارة؟","هتحجز استشارة؟ جهّز دول:","ملف أوراق على المكتب — «العقود والمراسلات»","بطاقة الرقم القومي — «إثبات الشخصية»","ورقة ملاحظات — «اكتب تسلسل الأحداث»","لوجو {n} — «احجز ميعاد»"]],design:[["٣ أسئلة قبل التوقيع","معلومة عامة من {n} — مش استشارة قانونية","ثلاثة بنود مرقمة على خلفية بلون المكتب، وأيقونة ميزان بسيطة","كاروسيل"]],ad:[["أصحاب شركات ومشاريع من ٢٨ لـ ٥٥ سنة في المنطقة{c}","١٤٠","١٠","احجز استشارة قانونية مع {n}{c}. المكتب بيحدد ميعاد مناسب لمسألتك. ابعت رسالة على واتساب.","احجز استشارة","ابعت رسالة على واتساب"]],articles:[["إيه اللي لازم يتكتب في عقد إيجار؟ (معلومة عامة)","عقد إيجار","أطراف العقد والمدة","القيمة وموعد السداد","التزامات الطرفين","استشارة مع {n}"],["الفرق بين الاستشارة والتوكيل","استشارة وتوكيل","يعني إيه استشارة","يعني إيه توكيل","إمتى تحتاج كل واحد","احجز موعد"]]},{id:"account",name:"مكتب محاسبة",rel:["newyear"],rhythm:"أصحاب المشاريع الصغيرة بيسألوا عن تنظيم الدفاتر والمستندات قبل المواعيد المحاسبية",posts:[["ملفات تجهزها للمحاسب",`قبل أول اجتماع مع المحاسب في {n}{c} جهّز:
+• كشف حساب البنك
+• الفواتير الصادرة والواردة
+• العقود الأساسية
+كده المراجعة بتبقى أسرع. حدد ميعاد على واتساب.
+⚠️ الأرقام والقواعد الضريبية بتتأكد مع المحاسب وبتتغير.`,"#محاسبة #مشاريع_صغيرة"],["اسأل المحاسب",`أي مستند مش فاهمه؟ اسأل محاسبك قبل ما تمضي.
+في {n} بتبدأ الاستشارة بميعاد على واتساب.`,"#محاسبة"]],reels:[["نظّم فواتيرك في ٣ خطوات","فواتيرك مبعثرة؟ نظمها:","فواتير على المكتب — «اجمعها كلها في مكان واحد»","تصوير فاتورة بالموبايل — «صوّر الفاتورة في نفس اليوم»","جدول إكسل بسيط — «سجلها في جدول شهري»","لوجو {n} — «راجعها مع محاسبك»"],["إحنا بنعمل إيه في {n}؟","خدمات مكتب {n}:","المحاسب على المكتب — «مراجعة دفاتر»","اجتماع مع عميل — «استشارات»","شاشة فيها قوائم — «تقارير دورية»","لوجو {n} — «احجز ميعاد»"]],design:[["ملفات تجهزها للمحاسب","من {n}{c}","ثلاث أيقونات (كشف حساب، فواتير، عقود) على خلفية فاتحة","بوست مربع"]],ad:[["أصحاب مشاريع صغيرة من ٢٥ لـ ٥٥ سنة في المنطقة{c}","١٢٠","١٠","محتاج محاسب لمشروعك؟ مكتب {n} بيقدم خدمات المحاسبة والمراجعة. ابعت رسالة وحدد ميعاد.","محاسب لمشروعك؟","ابعت رسالة على واتساب"]],articles:[["إزاي تنظم دفاتر مشروعك الصغير","تنظيم دفاتر المشروع","فصل الحساب الشخصي عن المشروع","تسجيل الإيرادات والمصروفات","مراجعة شهرية","خدمات {n}"],["إمتى تحتاج محاسب لمشروعك؟","محاسب لمشروع صغير","العلامات اللي تقولك محتاج","الفرق بين محاسب خارجي وموظف","إيه اللي تجهزه","احجز موعد"]]},{id:"travel",name:"شركة سياحة / سفر",rel:["summer","fitr","adha","newyear"],rhythm:"الناس بتقارن البرامج وبتسأل عن المواعيد وشروط الإلغاء قبل الحجز",posts:[["برنامج جديد",`برنامج جديد من {n}{c}: {w}.
+• الفندق والمواعيد وشروط الإلغاء على واتساب
+• الحجز بيتأكد بعد التوافر
+• ابعتلنا عدد الأفراد والتاريخ المناسب
+⚠️ الأسعار والتوافر بتتأكد قبل الحجز.`,"#سفر #سياحة #رحلات"],["قبل ما تسافر",`قبل ما تسافر راجع:
+✔️ جواز السفر ساري
+✔️ التأشيرة لو مطلوبة
+✔️ شروط الإلغاء
+فريق {n} بيساعدك تتأكد من كل ده.`,"#سفر"]],reels:[["وجهة الأسبوع","وجهة نقترحها عليك:","لقطة بانوراما للمكان — «ده المكان»","لقطة غرفة الفندق — «الإقامة»","لقطة نشاط أو جولة — «اللي هتعمله»","لوجو {n} — «للحجز ابعتلنا»"],["احجز رحلتك في ٣ خطوات","عايز تسافر؟","اختار البرنامج على واتساب","ابعت عدد الأفراد والتاريخ","أكد الحجز بعد التوافر","لوجو {n}"]],design:[["برنامج {w}","من {n}{c} — التفاصيل المؤكدة فقط","صورة وجهة بإضاءة غروب وشريط (المدة · الإقامة · الانتقالات) من تفاصيل البرنامج الفعلي","بوست مربع"]],ad:[["ناس من ٢٥ لـ ٥٥ سنة مهتمين بالسفر والسياحة","١٥٠","٧","برنامج جديد من {n}. اسأل عن التفاصيل والتوافر على واتساب.","برنامج سفر جديد","ابعت رسالة على واتساب"]],articles:[["٥ حاجات تراجعها قبل ما تحجز رحلة","حجز رحلة","صلاحية الجواز","متطلبات التأشيرة","شروط الإلغاء","احجز مع {n}"],["إزاي تختار فندق مناسب لرحلتك","اختيار فندق","الموقع","المرافق","التقييمات","حجز {n}"]]},{id:"furniture",name:"معرض أثاث وديكور",rel:["summer","newyear"],rhythm:"اللي بيجهز شقة بيسأل عن المقاسات والخامات ومواعيد التسليم",posts:[["مجموعة جديدة",`مجموعة جديدة في {n}{c}: {w}.
+• الخامات والألوان متاحة
+• قياس المكان بيتم قبل التصنيع
+• مواعيد التسليم بتتأكد قبل الطلب
+ابعتلنا أبعاد الأوضة ونرشح لك الأنسب.`,"#أثاث #ديكور"],["قيس مكانك الأول",`قبل ما تشتري أثاث: قيس الأوضة (الطول والعرض والباب).
+ابعتلنا الأبعاد في {n} ونقترح لك مجموعة تناسب المكان.`,"#مقاسات #ديكور"]],reels:[["جولة في المعرض","جولة في معرض {n}:","لقطة صالون كامل — «شكل المجموعة»","تقريب على خامة الخشب والقماش — «الخامات»","لقطة ألوان مختلفة جنب بعض — «الألوان المتاحة»","لوجو {n} — «زورنا أو ابعتلنا»"],["إزاي تقيس أوضتك","٣ خطوات لقياس المكان:","شريط قياس على الحيطة — «قيس العرض»","تسجيل الأرقام على ورقة — «واكتب الطول»","إرسالها على واتساب — «وابعتها لنا»","لوجو {n}"]],design:[["مجموعة جديدة","في {n}{c}","غرفة كاملة بإضاءة دافية وشريط (الخامة · الألوان · مدة التصنيع) من بيانات المنتج","بوست مربع"]],ad:[["ناس من ٢٥ لـ ٥٥ سنة في المنطقة{c}، مهتمين بتجهيز المنزل","١٤٠","١٠","مجموعات جديدة في {n}{c}. اطلب الأسعار والمقاسات على واتساب.","مجموعة جديدة","ابعت رسالة على واتساب"]],articles:[["إزاي تختار أثاث غرفة المعيشة","أثاث غرفة معيشة","قيس المساحة الأول","اختار الخامة حسب الاستخدام","وافق بين الألوان","زور {n}"],["٥ أخطاء شائعة في اختيار ألوان الديكور","ألوان ديكور","ألوان كتير مع بعض","تجاهل الإضاءة","تجاهل لون الحيطان","{n}"]]},{id:"car",name:"مركز صيانة سيارات",rel:["summer","newyear"],rhythm:"الناس بتفحص عربيتها قبل السفر والصيف",posts:[["قبل السفر",`قبل ما تسافر افحص: الزيت، الفرامل، الكاوتش، التكييف.
+احجز ميعاد في {n}{c} وابعت موديل العربية.
+⚠️ التشخيص بيتم بالفحص الفعلي مش بالرسايل.`,"#صيانة #سيارات"],["مواعيد المركز",`ابعت لنا على واتساب: موديل العربية + المشكلة.
+هنحدد ميعاد فحص في {n} ونرد عليك.`,"#مركز_صيانة"]],reels:[["فحص سريع قبل السفر","٣ حاجات تشيك عليها قبل ما تسافر:","فتح كبوت وقياس الزيت — «مستوى الزيت»","لقطة الكاوتش وضغط الهواء — «الكاوتش»","لقطة تجربة الفرامل — «الفرامل»","لوجو {n} — «احجز فحص»"],["جولة في الورشة","شوف مركز {n} من جوه:","لقطة مدخل الورشة","لقطة أجهزة الفحص","لقطة الفنيين بيشتغلوا","لوجو {n}"]],design:[["فحص قبل السفر","في {n}{c}","أربع أيقونات (زيت، فرامل، كاوتش، تكييف) على خلفية بلون المركز","بوست مربع"]],ad:[["ملاك سيارات من ٢٥ لـ ٥٥ سنة في المنطقة{c}","١٢٠","٧","احجز ميعاد فحص في {n}{c}. ابعت موديل العربية والمشكلة على واتساب.","احجز ميعاد فحص","ابعت رسالة على واتساب"]],articles:[["٥ علامات إن عربيتك محتاجة صيانة","صيانة السيارة","صوت غريب في الفرامل","لمبة تحذير على الطبلون","اهتزاز في الدركسيون","احجز في {n}"],["إزاي تحافظ على الكاوتش","العناية بالكاوتش","ضغط الهواء","التبديل الدوري","فحص التآكل","{n}"]]},{id:"school",name:"حضانة / مدرسة خاصة",rel:["school","summer"],rhythm:"موسم التقديم بيخلي الأهالي تسأل عن الأنشطة وشروط القبول",posts:[["باب التقديم",`باب التقديم في {n}{c}: {w}.
+• شروط القبول والأنشطة بتتبعت على واتساب
+• المصروفات بتتحدد من الإدارة
+• تقدر تحجز زيارة للمكان
+⚠️ مفيش صور أطفال بتتنشر من غير موافقة الأهل.`,"#تقديم #حضانة #مدرسة"],["يوم الطفل عندنا",`إزاي بيعدي يوم الطفل في {n}؟
+أنشطة، لعب، وقت راحة، ووجبة.
+ابعتلنا ونوضح لك الجدول اليومي.`,"#حضانة"]],reels:[["جولة في المكان","شوف مكان {n} (من غير وجوه أطفال):","الفصل فاضي بألوان الحيطان — «الفصول»","ملعب الأطفال — «مساحة اللعب»","أركان الأنشطة — «أنشطة»","لوجو {n} — «احجز زيارة»"],["أسئلة الأهالي","أكتر سؤال بيتسأل:","المديرة بتبص للكاميرا — «أول سؤال: السن المناسب؟»","لقطة الجدول اليومي — «الجدول بيتبعت لك»","لقطة الاستقبال — «ومواعيد الزيارة»","لوجو {n}"]],design:[["باب التقديم","{n}{c}","صورة المكان من غير وجوه أطفال وخلفية ألوان هادئة","بوست مربع"]],ad:[["أولياء أمور من ٢٥ لـ ٤٥ سنة في المنطقة{c}","١٣٠","١٠","التقديم متاح في {n}{c}. اسأل عن الشروط والأنشطة وحدد زيارة على واتساب.","باب التقديم","ابعت رسالة على واتساب"]],articles:[["إزاي تختار الحضانة المناسبة لطفلك","اختيار حضانة","الأمان والنظافة","الأنشطة","القرب من البيت","زور {n}"],["إزاي تجهّز طفلك للمدرسة","استعداد الطفل للمدرسة","النوم المنتظم","الاستقلال في الأكل","التعود على الفراق","{n}"]]},{id:"software",name:"شركة برمجيات / مواقع",rel:["newyear"],rhythm:"الشركات بتدور على أمثلة شغل واضحة قبل ما تتواصل",posts:[["أسئلة قبل مشروع موقعك",`قبل ما تبدأ مشروع موقع أو تطبيق جاوب:
+١) إيه هدفه؟
+٢) مين هيستخدمه؟
+٣) إيه الميزانية والمدة المتاحة؟
+في {n} بنجاوب معاك في أول مكالمة ونرتب لك خطة.
+⚠️ مفيش أرقام نتايج بتتنشر من غير موافقة العميل.`,"#برمجيات #مواقع #تطبيقات"],["اطلب عرض توضيحي",`عايز تشوف إزاي بنشتغل؟ اطلب عرض توضيحي لمشروع سابق من {n}.
+ابعتلنا على واتساب نوع نشاطك.`,"#عرض_توضيحي"]],reels:[["من الفكرة للإطلاق","مراحل مشروعنا في ٣٠ ثانية:","سبورة فيها رسومات الفكرة — «الفكرة»","شاشة تصميم الواجهة — «التصميم»","شاشة لوحة التحكم بتشتغل — «التطوير»","لوجو {n} — «اطلب عرض توضيحي»"],["عرض سريع للوحة التحكم","نوريك لوحة تحكم مشروع:","تسجيل شاشة بتفتح الصفحة الرئيسية","تسجيل شاشة بتضيف عنصر جديد","تسجيل شاشة بتطلع تقرير","لوجو {n}"]],design:[["مثال من شغلنا","من {n} — بموافقة العميل","لقطة شاشة نظيفة لمشروع داخل إطار موبايل","بوست مربع"]],ad:[["أصحاب شركات ومشاريع من ٢٥ لـ ٥٥ سنة","١٦٠","١٠","محتاج موقع أو تطبيق لنشاطك؟ اطلب عرض توضيحي من {n}.","اطلب عرض توضيحي","ابعت رسالة"]],articles:[["إزاي تختار شركة برمجيات لمشروعك","اختيار شركة برمجيات","شوف الأعمال السابقة","اتأكد من وضوح التواصل","اقرأ العقد والتسليم","تواصل مع {n}"],["الفرق بين الموقع والتطبيق","موقع وتطبيق","إمتى الموقع يكفي","إمتى تحتاج تطبيق","التكلفة والصيانة","{n}"]]}];var T=D.map(e=>x.find(n=>n.id===e.id)||e),I={post:"بوست",reel:"ريل",design:"تصميم",ad:"إعلان",article:"مقال SEO"},M="aiart-demo-v1",L=null;function P(e){let n=JSON.stringify(e);L=n;try{localStorage.setItem(M,n)}catch{}}function B(){let e=L;try{e=localStorage.getItem(M)||e}catch{}if(!e)return null;try{return JSON.parse(e)}catch{return null}}function Y(){L=null;try{localStorage.removeItem(M)}catch{}}var H=e=>+String(e).replace(/[٠-٩]/g,n=>String("٠١٢٣٤٥٦٧٨٩".indexOf(n))),h=e=>e.toLocaleString("ar-EG"),y=e=>e.replace(/[&<>"]/g,n=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[n]),G=e=>new Date(e).toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long"});function J(e){let n=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric"}).formatToParts(e);return{d:+n.find(r=>r.type==="day").value,m:+n.find(r=>r.type==="month").value}}function N(e){let n=[],r=new Date(e.getFullYear(),e.getMonth(),e.getDate());for(let d=0;d<=35;d++){let t=new Date(r);t.setDate(t.getDate()+d);let l=J(t),g={m:t.getMonth()+1,d:t.getDate()};l.m===9&&(l.d===1||d===0)&&n.push({key:"ramadan",label:"رمضان",w:d===0&&l.d>1?"في رمضان":"بمناسبة رمضان",date:t,days:d}),l.m===10&&l.d===1&&n.push({key:"fitr",label:"عيد الفطر",w:"بمناسبة عيد الفطر",date:t,days:d}),l.m===12&&l.d===10&&n.push({key:"adha",label:"عيد الأضحى",w:"بمناسبة عيد الأضحى",date:t,days:d}),g.m===2&&g.d===14&&n.push({key:"valentine",label:"عيد الحب",w:"بمناسبة عيد الحب",date:t,days:d}),g.m===3&&g.d===21&&n.push({key:"mothers",label:"عيد الأم",w:"بمناسبة عيد الأم",date:t,days:d}),g.m===12&&g.d===31&&n.push({key:"newyear",label:"رأس السنة",w:"مع بداية السنة الجديدة",date:t,days:d}),g.m===11&&t.getDay()===5&&g.d+7>30&&n.push({key:"blackfriday",label:"الجمعة البيضاء",w:"في موسم الجمعة البيضاء",date:t,days:d})}let u=r.getMonth()+1;return(u===8||u===9)&&n.push({key:"school",label:"موسم العودة للمدارس",w:"مع موسم العودة للمدارس",date:null,days:99}),u>=6&&u<=8&&n.push({key:"summer",label:"موسم الصيف",w:"في موسم الصيف",date:null,days:99}),n.sort((d,t)=>d.days-t.days)}function K(e,n,r,u){return e.replace(/\{n\}/g,n).replace(/\{c\}/g,r?" في "+r:"").replace(/\{w\}/g,u)}function z(e,n,r){let u=T.find(w=>w.id===e),d=new Date,l=N(d).filter(w=>u.rel.includes(w.key))[0],g=l?l.w:"الأسبوع ده",b=r?" في "+r:"",$=w=>{let k=new Date(d);return k.setDate(k.getDate()+w),k.toISOString()},p=l&&l.date?Math.max(1,l.days):0,S=l?l.date?`${l.label} بعد ${h(l.days)} يوم تقريبا، وده موسم مهم لمجال ${u.name}.`:`${l.label}، وده موسم مهم لمجال ${u.name}.`:u.rhythm+".",E=d.getMonth()%2,s=w=>w[Math.min(E,w.length-1)],o=s(u.posts),m=s(u.reels),i=u.design[0],c=u.ad[0],v=s(u.articles),a=w=>K(w,n,b?r:"",g),f=(w,k,j,A,R,C)=>({id:w,type:k,date:$(j),title:A,why:R,status:"pending",c:C,edits:[]});return[f(1,"post",p?Math.max(1,p-3):1,a(o[0]),S,{title:a(o[0]),text:a(o[1]),tags:o[2]}),f(2,"reel",p?Math.max(2,p-2):3,a(m[0]),"الريل بيوصل لناس جداد، وبيوضح شغلك قدام الناس بدل ما تحكيه.",{title:a(m[0]),hook:a(m[1]),beats:m.slice(2).map(a)}),f(3,"design",p?Math.max(3,p-1):6,a(i[0]),"تصميم ثابت للعرض أو للمناسبة، بنفس هوية بيزنسك.",{headline:a(i[0]),body:a(i[1]),visual:a(i[2]),format:i[3]}),f(4,"ad",p?Math.max(4,p-1):9,"حملة إعلانية","الإعلان بيقوي المنشور اللي وافقت عليه. الميزانية مقترحة وإنت اللي بتوافق عليها.",{audience:a(c[0]),daily:H(c[1]),days:H(c[2]),primary:a(c[3]),headline:a(c[4]),cta:c[5]}),f(5,"article",p?p+2:13,a(v[0]),"مقال بيجيب لك زوار من جوجل على كلمة بحث محددة.",{title:a(v[0]),keyword:a(v[1]),h:v.slice(2).map(a)})]}function O(e){return e.trim().split(/\s+/).filter(Boolean).length}function Q(e){let n=e.c,r="";if(e.type==="post")r=`<div class="d-k">نص البوست</div><div class="d-t">${y(n.text)}</div><div class="d-tags">${y(n.tags)}</div>`;else if(e.type==="reel"){let u=[[0,3],[3,10],[10,18],[18,26],[26,30]];r=`<div class="d-k">سيناريو ريل (٣٠ ثانية)</div><div class="d-sc"><div><b>${h(0)}–${h(3)} ث</b><span>الجملة الافتتاحية: «${y(n.hook)}»</span></div>`+n.beats.map((d,t)=>{let[l,g]=d.split(" — "),b=u[t+1];return`<div><b>${h(b[0])}–${h(b[1])} ث</b><span>${y(l)}${g?`<br><em>${y(g)}</em>`:""}</span></div>`}).join("")+"</div>"}else e.type==="design"?r=`<div class="d-k">بريف التصميم</div><div class="d-brief"><div><b>العنوان</b>${y(n.headline)}</div><div><b>النص</b>${y(n.body)}</div><div><b>فكرة الصورة</b>${y(n.visual)}</div><div><b>المقاس</b>${y(n.format)}</div></div>`:e.type==="ad"?r=`<div class="d-k">حملة إعلانية مقترحة</div><div class="d-brief"><div><b>الجمهور</b>${y(n.audience)}</div><div><b>الميزانية (مقترحة)</b>${h(n.daily)} جنيه في اليوم × ${h(n.days)} أيام = ${h(n.daily*n.days)} جنيه</div><div><b>العنوان</b>${y(n.headline)}</div><div><b>نص الإعلان</b>${y(n.primary)}</div><div><b>زر الإعلان</b>${y(n.cta)}</div></div><div class="d-note">الميزانية اقتراح للتوضيح. مفيش صرف إلا بعد موافقتك، ومفيش نتيجة متوقعة.</div>`:r=`<div class="d-k">مقال SEO</div><div class="d-brief"><div><b>العنوان</b>${y(n.title)}</div><div><b>كلمة البحث</b>${y(n.keyword)}</div><div><b>العناوين الفرعية</b>${n.h.map((u,d)=>`${h(d+1)}. ${y(u)}`).join("<br>")}</div></div>`;return e.edits.length&&(r+=`<div class="d-ed">نسخة معدلة (${h(e.edits.length)}): ${y(e.edits[e.edits.length-1])}</div>`),r}var U=/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\u{FE0F}]/gu;function V(e){return{post:["text","text"],reel:["hook","hook"],design:["body","body"],ad:["primary","primary"],article:["title","title"]}[e.type]}function q(e,n,r,u){let[d]=V(e),t=e.c[d],l=n;if(/(اقصر|أقصر|مختصر|قصير|اختصر)/.test(l)){let g=t.split(`
+`);t=g.length>2?g.slice(0,2).join(`
+`)+`
+`+g[g.length-1]:t.split(/[.!؟]/)[0]+"."}if(/(رسمي|بدون ايموجي|بدون إيموجي|من غير ايموجي|من غير إيموجي)/.test(l)&&(t=t.replace(U,"").replace(/ +\n/g,`
+`).trim()),/(مدينة|منطقة|المنطقة|اسم المنطقة)/.test(l)&&u&&t.indexOf(u)<0&&(t=t.replace(r,`${r} في ${u}`)),/(ايموجي|إيموجي)/.test(l)&&!/(بدون|من غير)/.test(l)&&(t+=" ✨"),/(عرض|خصم)/.test(l)&&e.type!=="article"&&(t+=`
+ملحوظة: تفاصيل العرض وسعره بتتحدد منك قبل النشر.`),e.type==="ad"&&/(ميزاني)/.test(l)){let g=l.match(/([0-9٠-٩]+)/);if(g){let b=+g[1].replace(/[٠-٩]/g,$=>String("٠١٢٣٤٥٦٧٨٩".indexOf($)));b>0&&b<1e5&&(e.c.daily=b)}}e.c[d]=t,e.edits.push(l)}function F(e){let n=B()||{sector:"",name:"",city:"",items:[],started:!1},r=n.sector||"",u=()=>new Date().toLocaleTimeString("ar-EG",{hour:"numeric",minute:"2-digit"}),d=()=>P(n);function t(){if(e.innerHTML=n.started?$():l(),p(),n.started){let s=e.querySelector(".d-chat");s&&(s.scrollTop=0)}}function l(){return`<div class="d-card">
+<h2 class="d-h">جرّب الفريق على بيزنسك</h2>
+<p class="d-p">اختار مجالك واكتب اسم بيزنسك. مدير التسويق هيبعتلك خطة الشهر، وتوافق أو تعدّل أو تمسح، زي ما بيحصل على واتساب.</p>
+<div class="d-lab">مجالك</div>
+<div class="d-chips">${T.map(s=>`<button type="button" class="d-chip" data-s="${s.id}" aria-pressed="${s.id===r}">${s.name}</button>`).join("")}</div>
+<label class="d-lab" for="d-name">اسم البيزنس</label>
+<input id="d-name" class="d-in" value="${y(n.name)}" placeholder="مثال: كافيه النخيل" autocomplete="off">
+<label class="d-lab" for="d-city">المدينة أو المنطقة (اختياري)</label>
+<input id="d-city" class="d-in" value="${y(n.city)}" placeholder="مثال: الشيخ زايد" autocomplete="off">
+<div class="d-err" id="d-err" hidden></div>
+<button type="button" class="d-go" id="d-go">شغّل الفريق</button>
+<p class="d-small">ده عرض تجريبي بيوضح شغل الفريق على مجالك. مش حساب شغال على بياناتك الفعلية.</p>
+</div>`}function g(s){let o=G(s.date),m=`<div class="d-msg d-in-m" data-id="${s.id}"><div class="d-tag t-${s.type}">${I[s.type]}</div><div class="d-dt">${o}</div><div class="d-ti">${y(s.title)}</div><div class="d-why">${y(s.why)}</div>`;return s.status==="pending"?m+='<div class="d-acts"><button class="d-ok" data-a="ok">موافق</button><button data-a="edit">عدّل</button><button class="d-no" data-a="del">امسح</button></div>':s.status==="working"?m+=`<div class="d-work">الفريق بيشتغل على ${I[s.type]}...</div>`:s.status==="deleted"?m=m.replace('class="d-ti"','class="d-ti d-del"')+'<div class="d-small">اتمسح. مش هيتنفذ.</div>':m+=`<div class="d-done">اتنفذ بعد موافقتك</div><div class="d-content">${Q(s)}</div><div class="d-acts"><button data-a="edit">عدّل</button><button class="d-no" data-a="del">امسح</button></div>`,s.editing&&(m+=`<div class="d-editbox"><textarea id="d-eb-${s.id}" rows="2" placeholder="اكتب التعديل. مثال: اقصر، أو بدون ايموجي، أو ضيف المنطقة"></textarea><button class="d-ok" data-a="send">ابعت التعديل</button></div>`),m+="</div>",m}function b(){let s=n.items.filter(a=>a.status==="done"),o=n.items.filter(a=>a.status==="deleted").length,m=n.items.filter(a=>a.edits.length).length,i=s.filter(a=>a.type==="reel").length*30,c=s.filter(a=>a.type==="post").reduce((a,f)=>a+O(f.c.text),0)+s.filter(a=>a.type==="article").reduce((a,f)=>a+O(f.c.h.join(" ")),0),v=s.filter(a=>a.type==="ad").reduce((a,f)=>a+f.c.daily*f.c.days,0);return`<div class="d-msg d-sum"><div class="d-ti">اتنفذ النهاردة</div>
+<div class="d-nums"><div><b>${h(s.length)}</b><span>اتوافق عليه واتنفذ</span></div><div><b>${h(m)}</b><span>اتعدّل</span></div><div><b>${h(o)}</b><span>اتمسح</span></div></div>
+<ul class="d-sl">${i?`<li>${h(i)} ثانية ريل جاهزة للمونتاج</li>`:""}${c?`<li>حوالي ${h(c)} كلمة نصوص ومقالات</li>`:""}${s.some(a=>a.type==="design")?"<li>بريف تصميم جاهز للمصمم</li>":""}${v?`<li>حملة إعلانية بميزانية مقترحة ${h(v)} جنيه، مش اتصرفت</li>`:""}</ul>
+<div class="d-small">الأرقام دي بتتحسب من اللي وافقت عليه هنا بس. مفيش نشر أو صرف حصل فعلا في العرض ده.</div></div>`}function $(){let s=T.find(i=>i.id===n.sector),o=n.items.every(i=>i.status==="done"||i.status==="deleted"),m=n.items.filter(i=>i.status==="pending").length;return`<div class="d-wa"><div class="d-bar"><span class="d-av">م</span><div><b>مدير التسويق</b><small>${y(n.name)} · ${s.name}</small></div><button class="d-reset" data-a="reset">ابدأ من الأول</button></div>
+<div class="d-chat">
+<div class="d-msg d-in-m"><div class="d-ti">أهلا، أنا مدير التسويق بتاع ${y(n.name)}.</div><div class="d-why">اتفقنا مع الفريق على خطة الشهر. كل بند مش هيتنفذ إلا بموافقتك. الساعة ${u()}</div></div>
+${n.items.map(g).join("")}
+${m>1?`<div class="d-allw"><button class="d-ok d-all" data-a="all">وافق على الباقي (${h(m)})</button></div>`:""}
+${o?b():""}
+</div></div>
+<p class="d-small">ده عرض تجريبي بيوضح شغل الفريق على مجالك. المحتوى مكتوب مسبقا للمجال، والتعديل بيتنفذ بقواعد بسيطة، مش حساب شغال على بياناتك.</p>`}function p(){e.querySelectorAll(".d-chip").forEach(o=>o.addEventListener("click",()=>{r=o.dataset.s,e.querySelectorAll(".d-chip").forEach(m=>m.setAttribute("aria-pressed",String(m===o)))}));let s=e.querySelector("#d-go");s&&s.addEventListener("click",()=>{let o=e.querySelector("#d-name").value.trim(),m=e.querySelector("#d-city").value.trim(),i=e.querySelector("#d-err");if(!r||!o){i.hidden=!1,i.textContent=r?"اكتب اسم البيزنس.":"اختار مجالك الأول.";return}n={sector:r,name:o,city:m,items:z(r,o,m),started:!0},d(),t();let c=e.getBoundingClientRect().top+window.scrollY-8;try{window.scrollTo({top:c,behavior:"smooth"})}catch{}}),e.querySelectorAll("[data-a]").forEach(o=>o.addEventListener("click",()=>E(o)))}function S(s){s.status="working",d(),t(),setTimeout(()=>{s.status="done",d(),t()},1100)}function E(s){let o=s.dataset.a;if(o==="reset"){Y(),n={sector:"",name:"",city:"",items:[],started:!1},r="",t();return}if(o==="all"){n.items.filter(c=>c.status==="pending").forEach(c=>c.status="working"),d(),t(),setTimeout(()=>{n.items.forEach(c=>{c.status==="working"&&(c.status="done")}),d(),t()},1400);return}let m=s.closest(".d-msg");if(!m)return;let i=n.items.find(c=>c.id===+m.dataset.id);if(o==="ok")S(i);else if(o==="del")i.status="deleted",i.editing=!1,d(),t();else if(o==="edit"){if(i.status==="pending"||i.status==="done")if(i.status==="pending"){i.editing=!0,d(),t();let c=e.querySelector("#d-eb-"+i.id);c&&c.focus()}else{i.editing=!i.editing,t();let c=e.querySelector("#d-eb-"+i.id);c&&c.focus()}}else if(o==="send"){let c=e.querySelector("#d-eb-"+i.id),v=c.value.trim();if(!v){c.focus();return}i.editing=!1,i.status==="pending"?(i.status="working",d(),t(),setTimeout(()=>{q(i,v,n.name,n.city),i.status="done",d(),t()},1100)):(i.status="working",d(),t(),setTimeout(()=>{q(i,v,n.name,n.city),i.status="done",d(),t()},900))}}t()}var _=()=>{let e=document.getElementById("demo");e&&F(e)};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",_):_();})();
+</script></body></html>
